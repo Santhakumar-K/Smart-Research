@@ -1,0 +1,7 @@
+{
+  "name": "SmartResearch+ AI Agent",
+  "description": "An advanced, multi-agent research assistant powered by Gemini. It performs evidence-based research, summarizes findings with citations, analyzes images, and provides audio interaction through transcription and text-to-speech.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
